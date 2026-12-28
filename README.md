@@ -12,12 +12,18 @@ I continuously expand my skills through hands-on projects, SOC investigations, a
 
 Currently pursuing opportunities in:
 
-- Security Operations Center (SOC)
-- Security Analyst
+Security Operations
+
+- SOC Analyst
 - Incident Response
-- Cybersecurity Operations
+- Threat Detection & Investigation
+
+Security Engineering
+
 - Infrastructure Security
-- Systems & Security Administration
+- Identity & Access Management
+- Network Security
+- Zero Trust Architecture
 
 ##  Infrastructure & IT Operations Projects 🏗
 
