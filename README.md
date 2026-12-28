@@ -25,16 +25,26 @@ Security Engineering
 - Network Security
 - Zero Trust Architecture
 
+## 🔐Zero Trust Architecture & Security Engineering Labs 
+My security engineering projects focus on applying Zero Trust principles to enterprise infrastructure through identity protection, least-privilege access, network segmentation, and continuous security monitoring.
+
+Each project demonstrates practical security implementation, validation, and risk reduction.
+
+| Security Domain      |Project                                                       | Zero Trust principle                     |
+|----------------------|--------------------------------------------------------------|------------------------------------------|
+| Identity Security    | <a href="https://github.com/hmiezan/Domain-Controller-Hardening-Project">Domain-Controller-Hardening</a>|Verify Explicitly|
+| Identity & Access    | <a href="https://github.com/hmiezan/Security-AD-server-with-DUO">	Duo MFA Implementation </a>          |Verify Explicitly|
+| Privileged Access    | <a href="https://xxxxxxx">	Windows LAPS </a>                                                            |Least Privilege|
+| Network Security    | <a href="https://github.com/hmiezan/Enterprise-Network-Segmentation-ASA-Firewall-Integration-Lab/blob/main/README.md">Cisco ASA Network Segmentation</a>                                                                      |Assume Breach|
+| Security Monitoring   | <a href="https://github.com/hmiezan/Reconnaissance-Detection-in-SecurityOnion-SOC-Lab">Security Onion Reconnaissance Detection</a>                                                                                                                    |Assume Breach|
+
+
 ##  Infrastructure & IT Operations Projects 🏗
 
-|Project                                                       ---- | Associated Project         |
-|-------------------------------------------------------------------|----------------------------|
-| Enterprise Network Segmentation & ASA Firewall Integration lab    | <a href="https://github.com/hmiezan/Enterprise-Network-Segmentation-ASA-Firewall-Integration-Lab/blob/main/README.md">Cisco ASA, Network Security</a>|
-| Domain-Controller-Hardening-Project                               |<a href="https://github.com/hmiezan/Domain-Controller-Hardening-Project">Active Directory Security</a>|
-| LAPS (Local Administrator Password Solution) implementation       |<a href="https://google.com">Privileged Access Management</a>|
-| Active-Directory-High-Availability-Deployment-Validation          |<a href="https://github.com/hmiezan/Active-Directory-High-Availability-Deployment-Validation">Identity Infrastructure</a>|
-| Reconnaissance-Detection-in-SecurityOnion-SOC-Lab                 |<a href="https://github.com/hmiezan/Reconnaissance-Detection-in-SecurityOnion-SOC-Lab">Threat Detection</a>|
-| DUO Security enforcement for on premise Windows Server            |<a href="https://github.com/hmiezan/Security-AD-server-with-DUO">	MFA & Identity Security & Access Management</a>|
+|Project                                                                                           | Technical Focus                    |
+|--------------------------------------------------------------------------------------------------|------------------------------------|
+| <a href="https://github.com/hmiezan/Active-Directory-High-Availability-Deployment-Validation">Active Directory High Availability</a>  | AD DS, DNS, replication, failover|
+| <a href="https://github.com/hmiezan/Active-Directory-High-Availability-Deployment-Validation">Virtualization Infrastructure</a>       | Proxmox|
 
 
 ## 🔍 SOC Investigation PortFolio
