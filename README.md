@@ -36,7 +36,7 @@ Each project demonstrates practical security implementation, validation, and ris
 | Identity & Access    | <a href="https://github.com/hmiezan/Security-AD-server-with-DUO">	Duo MFA Implementation </a>          |Verify Explicitly|
 | Privileged Access    | <a href="https://xxxxxxx">	Windows LAPS </a>                                                            |Least Privilege|
 | Network Security    | <a href="https://github.com/hmiezan/Enterprise-Network-Segmentation-ASA-Firewall-Integration-Lab/blob/main/README.md">Cisco ASA Network Segmentation</a>                                                                      |Assume Breach|
-| Security Monitoring   | <a href="https://github.com/hmiezan/Reconnaissance-Detection-in-SecurityOnion-SOC-Lab">Security Onion Reconnaissance Detection</a>                                                                                                                    |Assume Breach|
+| Security Monitoring   | <a href="https://github.com/hmiezan/Security-Onion-2.4-Deployment-and-Detection-Validation">Security Onion Reconnaissance Detection</a>                                                                                                                    |Assume Breach|
 
 
 ##  Infrastructure & IT Operations Projects 🏗
