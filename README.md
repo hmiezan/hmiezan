@@ -44,7 +44,7 @@ Each project demonstrates practical security implementation, validation, and ris
 |Project                                                                                           | Technical Focus                    |
 |--------------------------------------------------------------------------------------------------|------------------------------------|
 | <a href="https://github.com/hmiezan/Active-Directory-High-Availability-Deployment-Validation">Active Directory High Availability</a>  | AD DS, DNS, replication, failover|
-| <a href="https://github.com/hmiezan/Active-Directory-High-Availability-Deployment-Validation">Virtualization Infrastructure</a>       | Proxmox|
+| <a href="https://github.com/hmiezan/Enterprise-Virtualization-Infrastructure-Lab">Virtualization Infrastructure</a>       | Proxmox|
 
 
 ## 🔍 SOC Investigation PortFolio
